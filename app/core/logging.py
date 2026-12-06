@@ -23,6 +23,8 @@ _SAFE_EXTRA_FIELDS = (
     "client_ip",
     "event",
     "tool_name",
+    "environment",
+    "auth_enabled",
 )
 _HEALTH_PATH = "/health"
 
